@@ -1,15 +1,17 @@
-package com.chancode.mySet;
+package com.chancode.myset;
 
 import java.util.Iterator;
 import java.util.TreeSet;
 
-/** TreeSet 练习：元素自动排序 + 去重，演示三种遍历方式 */
-public class TreeSetDemo {
+/**
+ * TreeSet 基础练习：演示 Integer 元素的自动排序与去重，以及三种遍历方式。
+ */
+public class IntegerTreeSetDemo {
     public static void main(String[] args) {
 
         TreeSet<Integer> ts = new TreeSet<>();
 
-        // 故意乱序且重复添加，才能验证“排序 + 去重”两个特性
+        // 故意乱序且重复添加，才能验证"排序 + 去重"两个特性
         ts.add(3);
         ts.add(1);
         ts.add(2);
