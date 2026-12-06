@@ -1,4 +1,4 @@
-package com.chancode.test;
+package com.chancode.collections;
 
 import java.util.ArrayList;
 import java.util.Collections;
