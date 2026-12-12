@@ -27,8 +27,9 @@ JVM 底层机制的编码验证。
 java-se-core
 ├── m01-algorithm/          # 基础数据结构与经典算法实现
 ├── m02-collection-stream/  # 集合进阶与 Stream API 实战
-├── m03-exception-io/       # 异常处理与 IO 体系（规划演进）
-├── m04-thread-net/         # 并发基础与网络编程（规划演进）
-├── m05-reflect-proxy/      # 反射与动态代理（规划演进）
-├── m06-juc/                # JUC 并发编程进阶（规划演进）
-└── m07-jvm/                # JVM 底层原理实验（规划演进）
+├── m03-exception-io/       # 异常处理与 IO 体系
+├── m04-thread-net/         # 并发基础与网络编程
+├── m05-reflect-proxy/      # 反射与动态代理
+├── m06-juc/                # JUC 并发编程进阶
+└── m07-jvm/                # JVM 底层原理实验
+```
