@@ -11,15 +11,15 @@ JVM 底层机制的编码验证。
 
 ## Module Architecture
 
-| Module                  | Core Topics              | Engineering Focus           |
-|:------------------------|:-------------------------|:----------------------------|
-| `m01-algorithm`         | 排序、查找、递归与常见基础算法          | 手写核心逻辑，明确边界条件与时间/空间复杂度权衡    |
-| `m02-collection-stream` | 集合框架进阶、泛型、Stream 流与方法引用  | 容器底层结构对比、迭代器机制与函数式数据处理      |
-| `m03-exception-io`      | 异常体系、NIO/IO 流与文件系统操作     | 资源安全释放、缓冲机制与字节/字符流选型        |
-| `m04-thread-net`        | 多线程基础、线程通信与 Socket 网络编程  | 线程生命周期、同步原语与基础 C/S 网络模型     |
-| `m05-reflect-proxy`     | 反射机制、注解处理与动态代理           | 运行时元数据解析及 JDK 动态代理底层原理      |
-| `m06-juc`               | 线程池、锁机制、CAS、并发容器与异步编排    | 高并发场景下的线程安全、锁粒度控制与性能调优      |
-| `m07-jvm`               | 类加载机制、运行时数据区、JMM 与 GC 调优 | 内存模型验证、字节码分析与常见 OOM/GC 排查实验 |
+| Module                  | Core Topics              | Engineering Focus           | Status  |
+|:------------------------|:-------------------------|:----------------------------|:--------|
+| `m01-algorithm`         | 排序、查找、递归与常见基础算法          | 手写核心逻辑，明确边界条件与时间/空间复杂度权衡    | Done    |
+| `m02-collection-stream` | 集合框架进阶、泛型、Stream 流与方法引用  | 容器底层结构对比、迭代器机制与函数式数据处理      | Done    |
+| `m03-exception-io`      | 异常体系、NIO/IO 流与文件系统操作     | 资源安全释放、缓冲机制与字节/字符流选型        | Done    |
+| `m04-thread-net`        | 多线程基础、线程通信与 Socket 网络编程  | 线程生命周期、同步原语与基础 C/S 网络模型     | Done    |
+| `m05-reflect-proxy`     | 反射机制、注解处理与动态代理           | 运行时元数据解析及 JDK 动态代理底层原理      | Done    |
+| `m06-juc`               | 线程池、锁机制、CAS、并发容器与异步编排    | 高并发场景下的线程安全、锁粒度控制与性能调优      | Planned |
+| `m07-jvm`               | 类加载机制、运行时数据区、JMM 与 GC 调优 | 内存模型验证、字节码分析与常见 OOM/GC 排查实验 | Planned |
 
 ## Project Structure
 
@@ -30,6 +30,6 @@ java-se-core
 ├── m03-exception-io/       # 异常处理与 IO 体系
 ├── m04-thread-net/         # 并发基础与网络编程
 ├── m05-reflect-proxy/      # 反射与动态代理
-├── m06-juc/                # JUC 并发编程进阶
-└── m07-jvm/                # JVM 底层原理实验
+├── m06-juc/                # [Planned] JUC 并发编程进阶
+└── m07-jvm/                # [Planned] JVM 底层原理实验
 ```
